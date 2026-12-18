@@ -1,0 +1,188 @@
+H,ND_GEO_REGIONS_SAMPLER,20251201A,7,30,150
+C,Africa,30.3,1400,5
+N,Africa,Nigeria,NG,Abuja,Lagos,Naira,0.92,220,500,+234,.ng,5
+S,Nigeria,Lagos State,LA,Ikeja,Lagos,0.004,15,English
+S,Nigeria,Kano State,KN,Kano,Kano,0.048,16,Hausa
+S,Nigeria,Rivers State,RI,Port Harcourt,Port Harcourt,0.11,8,English
+S,Nigeria,Oyo State,OY,Ibadan,Ibadan,0.29,8.5,Yoruba
+S,Nigeria,Kaduna State,KD,Kaduna,Kaduna,0.046,9,Hausa
+N,Africa,South Africa,ZA,Pretoria,Johannesburg,Rand,1.22,61,400,+27,.za,5
+S,South Africa,Gauteng,GT,Johannesburg,Johannesburg,0.02,16,English
+S,South Africa,Western Cape,WC,Cape Town,Cape Town,0.13,7,English
+S,South Africa,KwaZulu Natal,ZN,Pietermaritzburg,Durban,0.09,11,Zulu
+S,South Africa,Eastern Cape,EC,Bhisho,Gqeberha,0.17,7,Xhosa
+S,South Africa,Limpopo,LP,Polokwane,Polokwane,0.12,5.8,Northern Sotho
+N,Africa,Egypt,EG,Cairo,Cairo,Egyptian Pound,1.00,110,360,+20,.eg,5
+S,Egypt,Cairo Governorate,CA,Cairo,Cairo,0.003,10,Arabic
+S,Egypt,Giza Governorate,GZ,Giza,Giza,0.001,8,Arabic
+S,Egypt,Alexandria Governorate,AL,Alexandria,Alexandria,0.003,6,Arabic
+S,Egypt,Aswan Governorate,AS,Aswan,Aswan,0.072,1.6,Arabic
+S,Egypt,Luxor Governorate,LX,Luxor,Luxor,0.055,1.3,Arabic
+N,Africa,Kenya,KE,Nairobi,Nairobi,Kenyan Shilling,0.58,58,120,+254,.ke,5
+S,Kenya,Nairobi County,NA,Nairobi,Nairobi,0.0007,5,Swahili
+S,Kenya,Mombasa County,MO,Mombasa,Mombasa,0.002,1.4,Swahili
+S,Kenya,Kisumu County,KI,Kisumu,Kisumu,0.002,1.2,Swahili
+S,Kenya,Uasin Gishu County,UG,Eldoret,Eldoret,0.34,1.5,Swahili
+S,Kenya,Nakuru County,NK,Nakuru,Nakuru,0.07,2.1,Swahili
+N,Africa,Ghana,GH,Accra,Accra,Cedi,0.24,33,80,+233,.gh,5
+S,Ghana,Greater Accra Region,GA,Accra,Accra,0.03,5.5,English
+S,Ghana,Ashanti Region,AS,Kumasi,Kumasi,0.24,5.9,Akan
+S,Ghana,Northern Region,NR,Tamale,Tamale,0.70,2.8,Dagbani
+S,Ghana,Western Region,WR,Sekondi Takoradi,Sekondi Takoradi,0.24,2.6,English
+S,Ghana,Volta Region,VO,Ho,Ho,0.21,1.9,Ewe
+C,Asia,44.6,4700,5
+N,Asia,India,IN,New Delhi,Mumbai,Indian Rupee,3.30,1400,3400,+91,.in,5
+S,India,Maharashtra,MH,Mumbai,Mumbai,0.31,125,Marathi
+S,India,Uttar Pradesh,UP,Lucknow,Kanpur,0.24,230,Hindi
+S,India,Tamil Nadu,TN,Chennai,Chennai,0.13,80,Tamil
+S,India,Karnataka,KA,Bengaluru,Bengaluru,0.19,70,Kannada
+S,India,West Bengal,WB,Kolkata,Kolkata,0.09,100,Bengali
+N,Asia,China,CN,Beijing,Shanghai,Renminbi,9.60,1410,19000,+86,.cn,5
+S,China,Guangdong,GD,Guangzhou,Guangzhou,0.18,127,Mandarin
+S,China,Sichuan,SC,Chengdu,Chengdu,0.48,84,Mandarin
+S,China,Henan,HE,Zhengzhou,Zhengzhou,0.17,99,Mandarin
+S,China,Shandong,SD,Jinan,Qingdao,0.16,100,Mandarin
+S,China,Jiangsu,JS,Nanjing,Nanjing,0.10,85,Mandarin
+N,Asia,Japan,JP,Tokyo,Tokyo,Japanese Yen,0.38,125,4200,+81,.jp,5
+S,Japan,Tokyo Metropolis,TM,Tokyo,Tokyo,0.02,14,Japanese
+S,Japan,Osaka Prefecture,OS,Osaka,Osaka,0.02,9,Japanese
+S,Japan,Hokkaido,HK,Sapporo,Sapporo,0.83,5,Japanese
+S,Japan,Aichi Prefecture,AI,Nagoya,Nagoya,0.05,7.5,Japanese
+S,Japan,Fukuoka Prefecture,FK,Fukuoka,Fukuoka,0.05,5.1,Japanese
+N,Asia,South Korea,KR,Seoul,Seoul,South Korean Won,0.10,52,1800,+82,.kr,5
+S,South Korea,Seoul Special City,SE,Seoul,Seoul,0.00,9.7,Korean
+S,South Korea,Gyeonggi Province,GG,Suwon,Suwon,0.10,13,Korean
+S,South Korea,Busan Metropolitan City,BS,Busan,Busan,0.08,3.4,Korean
+S,South Korea,Incheon Metropolitan City,IC,Incheon,Incheon,0.10,3.0,Korean
+S,South Korea,Daegu Metropolitan City,DG,Daegu,Daegu,0.09,2.5,Korean
+N,Asia,Indonesia,ID,Jakarta,Jakarta,Rupiah,1.90,275,1200,+62,.id,5
+S,Indonesia,Jakarta Special Region,JK,Jakarta,Jakarta,0.00,10.5,Indonesian
+S,Indonesia,West Java,JB,Bandung,Bandung,0.04,50,Indonesian
+S,Indonesia,Central Java,JT,Semarang,Semarang,0.03,35,Indonesian
+S,Indonesia,East Java,JI,Surabaya,Surabaya,0.05,40,Indonesian
+S,Indonesia,Bali,BA,Denpasar,Denpasar,0.01,4.5,Balinese
+C,Europe,10.2,750,5
+N,Europe,United Kingdom,GB,London,London,Pound Sterling,0.24,68,3300,+44,.uk,5
+S,United Kingdom,England,ENG,London,London,0.13,56,English
+S,United Kingdom,Scotland,SCT,Edinburgh,Glasgow,0.08,5.5,English
+S,United Kingdom,Wales,WLS,Cardiff,Swansea,0.02,3.2,English
+S,United Kingdom,Northern Ireland,NI,Belfast,Belfast,0.01,1.9,English
+S,United Kingdom,Isle of Man,IM,Douglas,Douglas,0.05,0.09,English
+N,Europe,Germany,DE,Berlin,Berlin,Euro,0.36,84,4400,+49,.de,5
+S,Germany,Bavaria,BY,Munich,Munich,0.07,13,German
+S,Germany,North Rhine Westphalia,NRW,Dusseldorf,Cologne,0.03,18,German
+S,Germany,Baden Wuerttemberg,BW,Stuttgart,Stuttgart,0.04,11,German
+S,Germany,Hesse,HE,Wiesbaden,Frankfurt,0.02,6.5,German
+S,Germany,Saxony,SN,Dresden,Leipzig,0.02,4.1,German
+N,Europe,France,FR,Paris,Paris,Euro,0.55,68,3200,+33,.fr,5
+S,France,Ile de France,IDF,Paris,Paris,0.01,12.5,French
+S,France,Provence Alpes Cote d Azur,PACA,Marseille,Marseille,0.03,5,French
+S,France,Nouvelle Aquitaine,NAQ,Bordeaux,Bordeaux,0.84,6,French
+S,France,Occitanie,OCC,Toulouse,Toulouse,0.72,6,French
+S,France,Auvergne Rhone Alpes,ARA,Lyon,Lyon,0.69,8,French
+N,Europe,Italy,IT,Rome,Rome,Euro,0.30,59,2300,+39,.it,5
+S,Italy,Lombardy,LOM,Milan,Milan,0.02,10,Italian
+S,Italy,Lazio,LAZ,Rome,Rome,0.02,6,Italian
+S,Italy,Campania,CAM,Naples,Naples,0.01,5.8,Italian
+S,Italy,Sicily,SIC,Palermo,Palermo,0.03,5,Italian
+S,Italy,Veneto,VEN,Venice,Venice,0.02,4.9,Italian
+N,Europe,Spain,ES,Madrid,Madrid,Euro,0.51,48,1900,+34,.es,5
+S,Spain,Andalusia,AND,Seville,Seville,0.09,8.5,Spanish
+S,Spain,Catalonia,CAT,Barcelona,Barcelona,0.03,7.8,Catalan
+S,Spain,Madrid Community,MAD,Madrid,Madrid,0.01,7,Spanish
+S,Spain,Valencian Community,VAL,Valencia,Valencia,0.02,5,Valencian
+S,Spain,Galicia,GAL,Santiago de Compostela,Vigo,0.03,2.7,Galician
+C,North America,24.7,600,5
+N,North America,United States,US,Washington DC,New York City,United States Dollar,9.80,335,26000,+1,.us,5
+S,United States,California,CA,Sacramento,Los Angeles,0.40,39,English
+S,United States,Texas,TX,Austin,Houston,0.70,30,English
+S,United States,New York,NY,Albany,New York City,0.14,20,English
+S,United States,Florida,FL,Tallahassee,Jacksonville,0.17,22,English
+S,United States,Illinois,IL,Springfield,Chicago,0.15,13,English
+N,North America,Canada,CA,Ottawa,Toronto,Canadian Dollar,10.00,39,2200,+1,.ca,5
+S,Canada,Ontario,ON,Toronto,Toronto,1.08,15,English
+S,Canada,Quebec,QC,Quebec City,Montreal,1.54,9,French
+S,Canada,British Columbia,BC,Victoria,Vancouver,0.95,5.2,English
+S,Canada,Alberta,AB,Edmonton,Calgary,0.66,4.5,English
+S,Canada,Manitoba,MB,Winnipeg,Winnipeg,0.65,1.4,English
+N,North America,Mexico,MX,Mexico City,Mexico City,Mexican Peso,1.90,130,1500,+52,.mx,5
+S,Mexico,Jalisco,JA,Guadalajara,Guadalajara,0.08,8.5,Spanish
+S,Mexico,Mexico State,ME,Toluca,Toluca,0.02,17,Spanish
+S,Mexico,Nuevo Leon,NL,Monterrey,Monterrey,0.06,6,Spanish
+S,Mexico,Puebla,PU,Puebla City,Puebla City,0.03,6.5,Spanish
+S,Mexico,Chihuahua,CH,Chihuahua,Chihuahua,0.25,4,Spanish
+N,North America,Cuba,CU,Havana,Havana,Cuban Peso,0.11,11,100,+53,.cu,5
+S,Cuba,Havana Province,HA,Havana,Havana,0.01,2.1,Spanish
+S,Cuba,Santiago de Cuba Province,SC,Santiago de Cuba,Santiago de Cuba,0.06,1.0,Spanish
+S,Cuba,Holguin Province,HO,Holguin,Holguin,0.09,1.1,Spanish
+S,Cuba,Granma Province,GR,Bayamo,Bayamo,0.08,0.8,Spanish
+S,Cuba,Villa Clara Province,VC,Santa Clara,Santa Clara,0.08,0.8,Spanish
+N,North America,Guatemala,GT,Guatemala City,Guatemala City,Quetzal,0.11,18,90,+502,.gt,5
+S,Guatemala,Guatemala Department,GU,Guatemala City,Guatemala City,0.02,3.0,Spanish
+S,Guatemala,Quetzaltenango Department,QZ,Quetzaltenango,Quetzaltenango,0.09,0.8,Spanish
+S,Guatemala,Huehuetenango Department,HU,Huehuetenango,Huehuetenango,0.74,0.9,Spanish
+S,Guatemala,Alta Verapaz Department,AV,Cobán,Cobán,0.87,1.2,Spanish
+S,Guatemala,Petén Department,PE,Flores,Flores,3.50,0.6,Spanish
+C,South America,17.8,430,5
+N,South America,Brazil,BR,Brasilia,Sao Paulo,Brazilian Real,8.50,215,2000,+55,.br,5
+S,Brazil,Sao Paulo,SP,Sao Paulo,Sao Paulo,0.25,46,Portuguese
+S,Brazil,Rio de Janeiro,RJ,Rio de Janeiro,Rio de Janeiro,0.04,17,Portuguese
+S,Brazil,Minas Gerais,MG,Belo Horizonte,Belo Horizonte,0.59,21,Portuguese
+S,Brazil,Bahia,BA,Salvador,Salvador,0.56,15,Portuguese
+S,Brazil,Parana,PR,Curitiba,Curitiba,0.20,11,Portuguese
+N,South America,Argentina,AR,Buenos Aires,Buenos Aires,Argentine Peso,2.78,46,600,+54,.ar,5
+S,Argentina,Buenos Aires Province,BA,La Plata,La Plata,0.30,17,Spanish
+S,Argentina,Cordoba Province,CB,Cordoba,Cordoba,0.17,4.0,Spanish
+S,Argentina,Santa Fe Province,SF,Santa Fe,Rosario,0.13,3.5,Spanish
+S,Argentina,Mendoza Province,ME,Mendoza,Mendoza,0.15,2.0,Spanish
+S,Argentina,Tucuman Province,TU,San Miguel de Tucuman,San Miguel de Tucuman,0.02,1.6,Spanish
+N,South America,Chile,CL,Santiago,Santiago,Chilean Peso,0.76,20,350,+56,.cl,5
+S,Chile,Santiago Metropolitan Region,RM,Santiago,Santiago,0.02,8,Spanish
+S,Chile,Valparaiso Region,VA,Valparaiso,Valparaiso,0.02,2,Spanish
+S,Chile,Biobio Region,BI,Concepcion,Concepcion,0.04,2,Spanish
+S,Chile,Araucania Region,AR,Temuco,Temuco,0.32,1.0,Spanish
+S,Chile,Antofagasta Region,AN,Antofagasta,Antofagasta,0.13,0.6,Spanish
+N,South America,Colombia,CO,Bogota,Bogota,Colombian Peso,1.14,52,400,+57,.co,5
+S,Colombia,Bogota Capital District,BO,Bogota,Bogota,0.02,7.4,Spanish
+S,Colombia,Antioquia Department,AN,Medellin,Medellin,0.63,6.5,Spanish
+S,Colombia,Valle del Cauca Department,VA,Cali,Cali,0.22,4.7,Spanish
+S,Colombia,Santander Department,SA,Bucaramanga,Bucaramanga,0.30,2.0,Spanish
+S,Colombia,Bolivar Department,BL,Cartagena,Cartagena,0.25,2.1,Spanish
+N,South America,Peru,PE,Lima,Lima,Sol,1.28,34,250,+51,.pe,5
+S,Peru,Lima Region,LI,Lima,Lima,0.03,10,Spanish
+S,Peru,Cusco Region,CU,Cusco,Cusco,0.07,1.4,Spanish
+S,Peru,Arequipa Region,AR,Arequipa,Arequipa,0.63,1.6,Spanish
+S,Peru,Piura Region,PI,Piura,Piura,0.36,2.0,Spanish
+S,Peru,Loreto Region,LO,Iquitos,Iquitos,0.37,1.0,Spanish
+C,Oceania,8.5,45,5
+N,Oceania,Australia,AU,Canberra,Sydney,Australian Dollar,7.70,26,1800,+61,.au,5
+S,Australia,New South Wales,NSW,Sydney,Sydney,0.81,8,English
+S,Australia,Victoria,VIC,Melbourne,Melbourne,0.24,7,English
+S,Australia,Queensland,QLD,Brisbane,Brisbane,1.73,5.5,English
+S,Australia,Western Australia,WA,Perth,Perth,2.53,3,English
+S,Australia,South Australia,SA,Adelaide,Adelaide,0.98,1.8,English
+N,Oceania,New Zealand,NZ,Wellington,Auckland,New Zealand Dollar,0.27,5,250,+64,.nz,5
+S,New Zealand,Auckland Region,AKL,Auckland,Auckland,0.05,1.7,English
+S,New Zealand,Wellington Region,WGN,Wellington,Wellington,0.01,0.5,English
+S,New Zealand,Canterbury Region,CAN,Christchurch,Christchurch,0.45,0.7,English
+S,New Zealand,Otago Region,OTA,Dunedin,Dunedin,0.32,0.24,English
+S,New Zealand,Waikato Region,WAI,Hamilton,Hamilton,0.25,0.5,English
+N,Oceania,Papua New Guinea,PG,Port Moresby,Port Moresby,Kina,0.46,9.5,30,+675,.pg,5
+S,Papua New Guinea,National Capital District,NCD,Port Moresby,Port Moresby,0.002,0.4,Tok Pisin
+S,Papua New Guinea,Morobe Province,MRB,Lae,Lae,0.34,0.7,Tok Pisin
+S,Papua New Guinea,Eastern Highlands Province,EHP,Goroka,Goroka,0.11,0.6,Tok Pisin
+S,Papua New Guinea,Western Highlands Province,WHP,Mount Hagen,Mount Hagen,0.08,0.6,Tok Pisin
+S,Papua New Guinea,Madang Province,MDG,Madang,Madang,0.30,0.5,Tok Pisin
+N,Oceania,Fiji,FJ,Suva,Suva,Fijian Dollar,0.02,0.9,5,+679,.fj,5
+S,Fiji,Central Division,CD,Suva,Suva,0.02,0.4,Fijian
+S,Fiji,Western Division,WD,Lautoka,Lautoka,0.01,0.3,Fijian
+S,Fiji,Northern Division,ND,Labasa,Labasa,0.02,0.2,Fijian
+S,Fiji,Eastern Division,ED,Levuka,Levuka,0.01,0.1,Fijian
+S,Fiji,Rotuma,RT,Ahau,Ahau,0.004,0.002,Fijian
+N,Oceania,Samoa,WS,Apia,Apia,Tala,0.03,0.2,2,+685,.ws,5
+S,Samoa,Aana,AA,Leulumoega,Leulumoega,0.04,0.02,Samoan
+S,Samoa,Aiga i le Tai,AI,Mulifanua,Mulifanua,0.02,0.01,Samoan
+S,Samoa,Atua,AT,Lufilufi,Lufilufi,0.04,0.02,Samoan
+S,Samoa,Tuamasaga,TU,Apia,Apia,0.04,0.07,Samoan
+S,Samoa,Fa asaleleaga,FA,Safotulafai,Safotulafai,0.06,0.01,Samoan
+C,Antarctica,14.0,0,0

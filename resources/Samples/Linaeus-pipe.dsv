@@ -1,0 +1,274 @@
+H|ND_LINNAEUS_SAMPLER|20251201A|1|2|6|14|37|71|142
+K|Life|Animalia|Animals
+P|Animalia|Chordata|Chordates
+C|Chordata|Mammalia|Mammals
+O|Mammalia|Primates|Primates
+F|Primates|Hominidae|Great apes
+G|Hominidae|Homo|Humans
+S|Homo|Homo sapiens|Modern human
+S|Homo|Homo neanderthalensis|Neanderthal
+G|Hominidae|Pan|Chimpanzees
+S|Pan|Pan troglodytes|Common chimpanzee
+S|Pan|Pan paniscus|Bonobo
+F|Primates|Cercopithecidae|Old World monkeys
+G|Cercopithecidae|Macaca|Macaques
+S|Macaca|Macaca mulatta|Rhesus macaque
+S|Macaca|Macaca fascicularis|Long-tailed macaque
+G|Cercopithecidae|Papio|Baboons
+S|Papio|Papio anubis|Olive baboon
+S|Papio|Papio hamadryas|Hamadryas baboon
+F|Primates|Callitrichidae|Marmosets and tamarins
+G|Callitrichidae|Callithrix|Marmosets
+S|Callithrix|Callithrix jacchus|Common marmoset
+S|Callithrix|Callithrix penicillata|Black-tufted marmoset
+G|Callitrichidae|Saguinus|Tamarins
+S|Saguinus|Saguinus oedipus|Cottontop tamarin
+S|Saguinus|Saguinus imperator|Emperor tamarin
+O|Mammalia|Carnivora|Carnivores
+F|Carnivora|Felidae|Cats
+G|Felidae|Panthera|Big cats
+S|Panthera|Panthera leo|Lion
+S|Panthera|Panthera tigris|Tiger
+G|Felidae|Felis|Small cats
+S|Felis|Felis catus|Domestic cat
+S|Felis|Felis silvestris|Wildcat
+F|Carnivora|Canidae|Dogs and relatives
+G|Canidae|Canis|Dogs and wolves
+S|Canis|Canis lupus|Gray wolf
+S|Canis|Canis lupus familiaris|Domestic dog
+G|Canidae|Vulpes|True foxes
+S|Vulpes|Vulpes vulpes|Red fox
+S|Vulpes|Vulpes lagopus|Arctic fox
+F|Carnivora|Ursidae|Bears
+G|Ursidae|Ursus|Bears
+S|Ursus|Ursus arctos|Brown bear
+S|Ursus|Ursus maritimus|Polar bear
+G|Ursidae|Ailuropoda|Giant pandas
+S|Ailuropoda|Ailuropoda melanoleuca|Giant panda
+S|Ailuropoda|Ailuropoda microta|Dwarf panda (extinct)
+O|Mammalia|Rodentia|Rodents
+F|Rodentia|Muridae|Mice and rats
+G|Muridae|Mus|Mice
+S|Mus|Mus musculus|House mouse
+S|Mus|Mus spretus|Algerian mouse
+G|Muridae|Rattus|Rats
+S|Rattus|Rattus norvegicus|Brown rat
+S|Rattus|Rattus rattus|Black rat
+F|Rodentia|Sciuridae|Squirrels
+G|Sciuridae|Sciurus|Tree squirrels
+S|Sciurus|Sciurus carolinensis|Eastern gray squirrel
+S|Sciurus|Sciurus vulgaris|Red squirrel
+G|Sciuridae|Marmota|Marmots
+S|Marmota|Marmota monax|Groundhog
+S|Marmota|Marmota marmota|Alpine marmot
+F|Rodentia|Castoridae|Beavers
+G|Castoridae|Castor|Beavers
+S|Castor|Castor fiber|Eurasian beaver
+S|Castor|Castor canadensis|North American beaver
+G|Castoridae|Palaeocastor|Ancient beavers
+S|Palaeocastor|Palaeocastor fossor|Fossor beaver
+S|Palaeocastor|Palaeocastor peninsulatus|Peninsular beaver
+C|Chordata|Aves|Birds
+O|Aves|Passeriformes|Perching birds
+F|Passeriformes|Corvidae|Crows and jays
+G|Corvidae|Corvus|Crows and ravens
+S|Corvus|Corvus corax|Common raven
+S|Corvus|Corvus brachyrhynchos|American crow
+G|Corvidae|Pica|Magpies
+S|Pica|Pica pica|Eurasian magpie
+S|Pica|Pica hudsonia|Black-billed magpie
+F|Passeriformes|Paridae|Tits and chickadees
+G|Paridae|Parus|Tits
+S|Parus|Parus major|Great tit
+S|Parus|Parus caeruleus|Blue tit
+G|Paridae|Poecile|Chickadees
+S|Poecile|Poecile atricapillus|Black-capped chickadee
+S|Poecile|Poecile gambeli|Mountain chickadee
+F|Passeriformes|Fringillidae|Finches
+G|Fringillidae|Fringilla|True finches
+S|Fringilla|Fringilla coelebs|Chaffinch
+S|Fringilla|Fringilla montifringilla|Brambling
+G|Fringillidae|Carduelis|Goldfinches
+S|Carduelis|Carduelis carduelis|European goldfinch
+S|Carduelis|Carduelis chloris|European greenfinch
+O|Aves|Accipitriformes|Hawks and eagles
+F|Accipitriformes|Accipitridae|Hawks and eagles
+G|Accipitridae|Aquila|Eagles
+S|Aquila|Aquila chrysaetos|Golden eagle
+S|Aquila|Aquila heliaca|Imperial eagle
+G|Accipitridae|Buteo|Buzzards
+S|Buteo|Buteo buteo|Common buzzard
+S|Buteo|Buteo jamaicensis|Red-tailed hawk
+F|Accipitriformes|Pandionidae|Ospreys
+G|Pandionidae|Pandion|Ospreys
+S|Pandion|Pandion haliaetus|Osprey
+S|Pandion|Pandion cristatus|Eastern osprey
+G|Accipitridae|Haliaeetus|Sea eagles
+S|Haliaeetus|Haliaeetus leucocephalus|Bald eagle
+S|Haliaeetus|Haliaeetus albicilla|White-tailed eagle
+F|Accipitriformes|Sagittariidae|Secretary birds
+G|Sagittariidae|Sagittarius|Secretary bird genus
+S|Sagittarius|Sagittarius serpentarius|Secretary bird
+S|Sagittarius|Sagittarius africana|African secretary (historic)
+O|Aves|Anseriformes|Ducks and geese
+F|Anseriformes|Anatidae|Ducks and geese
+G|Anatidae|Anas|Dabbling ducks
+S|Anas|Anas platyrhynchos|Mallard
+S|Anas|Anas acuta|Northern pintail
+G|Anatidae|Branta|Black geese
+S|Branta|Branta canadensis|Canada goose
+S|Branta|Branta leucopsis|Barnacle goose
+F|Anseriformes|Anseridae|True geese
+G|Anseridae|Anser|Gray geese
+S|Anser|Anser anser|Greylag goose
+S|Anser|Anser albifrons|Greater white-fronted goose
+G|Anseridae|Chen|Snow geese
+S|Chen|Chen caerulescens|Snow goose
+S|Chen|Chen rossii|Ross's goose
+F|Anseriformes|Dendrocygnidae|Whistling ducks
+G|Dendrocygnidae|Dendrocygna|Whistling ducks
+S|Dendrocygna|Dendrocygna viduata|White-faced whistling duck
+S|Dendrocygna|Dendrocygna arcuata|Wandering whistling duck
+C|Chordata|Reptilia|Reptiles
+O|Reptilia|Squamata|Lizards and snakes
+F|Squamata|Colubridae|Colubrid snakes
+G|Colubridae|Natrix|Grass snakes
+S|Natrix|Natrix natrix|Grass snake
+S|Natrix|Natrix helvetica|Barred grass snake
+G|Colubridae|Pantherophis|Rat snakes
+S|Pantherophis|Pantherophis guttatus|Corn snake
+S|Pantherophis|Pantherophis alleghaniensis|Eastern ratsnake
+F|Squamata|Gekkonidae|Geckos
+G|Gekkonidae|Gekko|Typical geckos
+S|Gekko|Gekko gecko|Tokay gecko
+S|Gekko|Gekko monarchus|Four-clawed gecko
+G|Gekkonidae|Hemidactylus|House geckos
+S|Hemidactylus|Hemidactylus frenatus|Common house gecko
+S|Hemidactylus|Hemidactylus turcicus|Mediterranean gecko
+F|Squamata|Iguanidae|Iguanas
+G|Iguanidae|Iguana|Iguanas
+S|Iguana|Iguana iguana|Green iguana
+S|Iguana|Iguana delicatissima|Lesser Antillean iguana
+G|Iguanidae|Ctenosaura|Spiny-tailed iguanas
+S|Ctenosaura|Ctenosaura similis|Black spiny-tailed iguana
+S|Ctenosaura|Ctenosaura pectinata|Mexican spiny-tailed iguana
+O|Reptilia|Testudines|Turtles and tortoises
+F|Testudines|Cheloniidae|Sea turtles
+G|Cheloniidae|Chelonia|Green sea turtles
+S|Chelonia|Chelonia mydas|Green sea turtle
+S|Chelonia|Chelonia agassizii|Black sea turtle
+G|Cheloniidae|Caretta|Loggerhead turtles
+S|Caretta|Caretta caretta|Loggerhead sea turtle
+S|Caretta|Caretta gigas|Giant loggerhead (historic)
+F|Testudines|Testudinidae|Tortoises
+G|Testudinidae|Testudo|Mediterranean tortoises
+S|Testudo|Testudo graeca|Greek tortoise
+S|Testudo|Testudo hermanni|Hermann's tortoise
+G|Testudinidae|Gopherus|Gopher tortoises
+S|Gopherus|Gopherus polyphemus|Gopher tortoise
+S|Gopherus|Gopherus agassizii|Desert tortoise
+F|Testudines|Emydidae|Pond turtles
+G|Emydidae|Emys|Pond turtles
+S|Emys|Emys orbicularis|European pond turtle
+S|Emys|Emys trinacris|Sicilian pond turtle
+G|Emydidae|Terrapene|Box turtles
+S|Terrapene|Terrapene carolina|Common box turtle
+S|Terrapene|Terrapene ornata|Ornate box turtle
+O|Reptilia|Crocodylia|Crocodilians
+F|Crocodylia|Crocodylidae|True crocodiles
+G|Crocodylidae|Crocodylus|Crocodiles
+S|Crocodylus|Crocodylus niloticus|Nile crocodile
+S|Crocodylus|Crocodylus porosus|Saltwater crocodile
+G|Crocodylidae|Osteolaemus|Dwarf crocodiles
+S|Osteolaemus|Osteolaemus tetraspis|Dwarf crocodile
+S|Osteolaemus|Osteolaemus osborni|Osborn's dwarf crocodile
+F|Crocodylia|Alligatoridae|Alligators and caimans
+G|Alligatoridae|Alligator|Alligators
+S|Alligator|Alligator mississippiensis|American alligator
+S|Alligator|Alligator sinensis|Chinese alligator
+G|Alligatoridae|Caiman|Caimans
+S|Caiman|Caiman crocodilus|Spectacled caiman
+S|Caiman|Caiman yacare|Yacare caiman
+P|Animalia|Arthropoda|Arthropods
+C|Arthropoda|Insecta|Insects
+O|Insecta|Coleoptera|Beetles
+F|Coleoptera|Coccinellidae|Lady beetles
+G|Coccinellidae|Coccinella|Ladybirds
+S|Coccinella|Coccinella septempunctata|Seven-spot ladybird
+S|Coccinella|Coccinella novemnotata|Nine-spotted ladybird
+G|Coccinellidae|Harmonia|Asian ladybirds
+S|Harmonia|Harmonia axyridis|Harlequin ladybird
+S|Harmonia|Harmonia dimidiata|Dimidiate ladybird
+F|Coleoptera|Carabidae|Ground beetles
+G|Carabidae|Carabus|Ground beetles
+S|Carabus|Carabus nemoralis|Bronze carabid
+S|Carabus|Carabus auratus|Golden ground beetle
+G|Carabidae|Pterostichus|Ground beetles
+S|Pterostichus|Pterostichus melanarius|Common black ground beetle
+S|Pterostichus|Pterostichus madidus|Black clock beetle
+F|Coleoptera|Scarabaeidae|Scarab beetles
+G|Scarabaeidae|Scarabaeus|Sacred scarabs
+S|Scarabaeus|Scarabaeus sacer|Sacred scarab
+S|Scarabaeus|Scarabaeus viettei|Viette's scarab
+G|Scarabaeidae|Dynastes|Rhinoceros beetles
+S|Dynastes|Dynastes hercules|Hercules beetle
+S|Dynastes|Dynastes tityus|Eastern Hercules beetle
+C|Arthropoda|Arachnida|Spiders and scorpions
+O|Arachnida|Araneae|Spiders
+F|Araneae|Theraphosidae|Tarantulas
+G|Theraphosidae|Grammostola|Tarantulas
+S|Grammostola|Grammostola rosea|Chilean rose tarantula
+S|Grammostola|Grammostola pulchra|Brazilian black tarantula
+G|Theraphosidae|Brachypelma|New world tarantulas
+S|Brachypelma|Brachypelma smithi|Mexican redknee tarantula
+S|Brachypelma|Brachypelma hamorii|Mexican redknee tarantula
+F|Araneae|Salticidae|Jumping spiders
+G|Salticidae|Phidippus|Jumping spiders
+S|Phidippus|Phidippus audax|Bold jumping spider
+S|Phidippus|Phidippus regius|Regal jumping spider
+G|Salticidae|Salticus|Zebra spiders
+S|Salticus|Salticus scenicus|Zebra spider
+S|Salticus|Salticus mutabilis|Variable zebra spider
+F|Araneae|Lycosidae|Wolf spiders
+G|Lycosidae|Lycosa|Wolf spiders
+S|Lycosa|Lycosa tarantula|European wolf spider
+S|Lycosa|Lycosa singoriensis|Steppe wolf spider
+G|Lycosidae|Pardosa|Thin-legged wolf spiders
+S|Pardosa|Pardosa amentata|Spotted wolf spider
+S|Pardosa|Pardosa milvina|Striped wolf spider
+C|Arthropoda|Crustacea|Crabs and shrimps
+O|Crustacea|Decapoda|Crabs and lobsters
+F|Decapoda|Portunidae|Swimming crabs
+G|Portunidae|Callinectes|Blue crabs
+S|Callinectes|Callinectes sapidus|Atlantic blue crab
+S|Callinectes|Callinectes bellicosus|Arched swimming crab
+G|Portunidae|Portunus|Swimming crabs
+S|Portunus|Portunus pelagicus|Blue swimming crab
+S|Portunus|Portunus trituberculatus|Gazami crab
+F|Decapoda|Homaridae|True lobsters
+G|Homaridae|Homarus|Lobsters
+S|Homarus|Homarus americanus|American lobster
+S|Homarus|Homarus gammarus|European lobster
+G|Homaridae|Nephrops|Norway lobsters
+S|Nephrops|Nephrops norvegicus|Norway lobster
+S|Nephrops|Nephropsis acanthura|Spiny lobster
+O|Crustacea|Isopoda|Isopods
+F|Isopoda|Armadillidiidae|Pill bugs
+G|Armadillidiidae|Armadillidium|Pill woodlice
+S|Armadillidium|Armadillidium vulgare|Common pill bug
+S|Armadillidium|Armadillidium nasatum|Nosy pill bug
+G|Armadillidiidae|Armadillo|Pill bugs
+S|Armadillo|Armadillo officinalis|Mediterranean pill bug
+S|Armadillo|Armadillo tuberculatum|Tuberculate pill bug
+F|Isopoda|Ligiaidae|Rock lice
+G|Ligiaidae|Ligia|Rock lice
+S|Ligia|Ligia oceanica|Sea slater
+S|Ligia|Ligia exotica|Sea roach
+O|Crustacea|Euphausiacea|Krill
+F|Euphausiacea|Euphausiidae|Krill
+G|Euphausiidae|Euphausia|Krill
+S|Euphausia|Euphausia superba|Antarctic krill
+S|Euphausia|Euphausia pacifica|North Pacific krill
+G|Euphausiidae|Thysanoessa|Krill
+S|Thysanoessa|Thysanoessa inermis|Northern krill
+S|Thysanoessa|Thysanoessa longicaudata|Long-tailed krill

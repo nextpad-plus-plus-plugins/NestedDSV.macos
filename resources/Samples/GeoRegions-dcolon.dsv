@@ -1,0 +1,114 @@
+H::ND_GEO_REGIONS_SAMPLER::20251201A::7::20::86
+C::North America::24.7::600::3
+N::North America::United States::US::Washington DC::New York City::United States Dollar::9.8::335::26000::+1::.us::6
+S::United States::California::CA::Sacramento::Los Angeles::0.4::39.0::English
+S::United States::Texas::TX::Austin::Houston::0.7::30.0::English
+S::United States::New York::NY::Albany::New York City::0.1::20.0::English
+S::United States::Florida::FL::Tallahassee::Jacksonville::0.2::22.0::English
+S::United States::Illinois::IL::Springfield::Chicago::0.1::13.0::English
+S::United States::Hawaii::HI::Honolulu::Honolulu::0.02::1.5::English
+N::North America::Canada::CA::Ottawa::Toronto::Canadian Dollar::10.0::39.0::2200::+1::.ca::4
+S::Canada::Ontario::ON::Toronto::Toronto::1.1::15.0::English
+S::Canada::Quebec::QC::Quebec City::Montreal::1.5::9.0::French
+S::Canada::British Columbia::BC::Victoria::Vancouver::0.9::5.0::English
+S::Canada::Alberta::AB::Edmonton::Calgary::0.7::4.5::English
+N::North America::Mexico::MX::Mexico City::Mexico City::Mexican Peso::1.9::130.0::1500::+52::.mx::4
+S::Mexico::Jalisco::JA::Guadalajara::Guadalajara::0.08::8.5::Spanish
+S::Mexico::Mexico State::ME::Toluca::Toluca::0.02::17.0::Spanish
+S::Mexico::Nuevo Leon::NL::Monterrey::Monterrey::0.06::6.0::Spanish
+S::Mexico::Puebla::PU::Puebla City::Puebla City::0.03::6.5::Spanish
+C::Europe::10.2::750::5
+N::Europe::United Kingdom::GB::London::London::Pound Sterling::0.24::68.0::3300::+44::.uk::4
+S::United Kingdom::England::ENG::London::London::0.13::56.0::English
+S::United Kingdom::Scotland::SCT::Edinburgh::Glasgow::0.08::5.5::English
+S::United Kingdom::Wales::WLS::Cardiff::Swansea::0.02::3.2::English
+S::United Kingdom::Northern Ireland::NI::Belfast::Belfast::0.01::1.9::English
+N::Europe::Germany::DE::Berlin::Berlin::Euro::0.36::84.0::4400::+49::.de::4
+S::Germany::Bavaria::BY::Munich::Munich::0.07::13.0::German
+S::Germany::North Rhine Westphalia::NRW::Dusseldorf::Cologne::0.03::18.0::German
+S::Germany::Baden Wuerttemberg::BW::Stuttgart::Stuttgart::0.04::11.0::German
+S::Germany::Hesse::HE::Wiesbaden::Frankfurt::0.02::6.5::German
+N::Europe::France::FR::Paris::Paris::Euro::0.55::68.0::3200::+33::.fr::4
+S::France::Ile de France::IDF::Paris::Paris::0.01::12.5::French
+S::France::Provence Alpes Cote d Azur::PACA::Marseille::Marseille::0.03::5.0::French
+S::France::Nouvelle Aquitaine::NAQ::Bordeaux::Bordeaux::0.8::6.0::French
+S::France::Occitanie::OCC::Toulouse::Toulouse::0.7::6.0::French
+N::Europe::Italy::IT::Rome::Rome::Euro::0.30::59.0::2300::+39::.it::4
+S::Italy::Lombardy::LOM::Milan::Milan::0.02::10.0::Italian
+S::Italy::Lazio::LAZ::Rome::Rome::0.02::6.0::Italian
+S::Italy::Campania::CAM::Naples::Naples::0.01::5.8::Italian
+S::Italy::Sicily::SIC::Palermo::Palermo::0.03::5.0::Italian
+N::Europe::Spain::ES::Madrid::Madrid::Euro::0.51::48.0::1900::+34::.es::4
+S::Spain::Andalusia::AND::Seville::Seville::0.09::8.5::Spanish
+S::Spain::Catalonia::CAT::Barcelona::Barcelona::0.03::7.8::Catalan
+S::Spain::Madrid Community::MAD::Madrid::Madrid::0.01::7.0::Spanish
+S::Spain::Valencian Community::VAL::Valencia::Valencia::0.02::5.0::Valencian
+C::Asia::44.6::4700::3
+N::Asia::India::IN::New Delhi::Mumbai::Indian Rupee::3.3::1400.0::3400::+91::.in::6
+S::India::Maharashtra::MH::Mumbai::Mumbai::0.31::125.0::Marathi
+S::India::Uttar Pradesh::UP::Lucknow::Kanpur::0.24::230.0::Hindi
+S::India::Tamil Nadu::TN::Chennai::Chennai::0.13::80.0::Tamil
+S::India::Karnataka::KA::Bengaluru::Bengaluru::0.19::70.0::Kannada
+S::India::West Bengal::WB::Kolkata::Kolkata::0.09::100.0::Bengali
+S::India::Gujarat::GJ::Gandhinagar::Ahmedabad::0.20::70.0::Gujarati
+N::Asia::China::CN::Beijing::Shanghai::Renminbi::9.6::1410.0::19000::+86::.cn::6
+S::China::Guangdong::GD::Guangzhou::Guangzhou::0.18::127.0::Mandarin
+S::China::Sichuan::SC::Chengdu::Chengdu::0.48::84.0::Mandarin
+S::China::Henan::HE::Zhengzhou::Zhengzhou::0.17::99.0::Mandarin
+S::China::Shandong::SD::Jinan::Qingdao::0.16::100.0::Mandarin
+S::China::Jiangsu::JS::Nanjing::Nanjing::0.10::85.0::Mandarin
+S::China::Zhejiang::ZJ::Hangzhou::Hangzhou::0.10::65.0::Mandarin
+N::Asia::Japan::JP::Tokyo::Tokyo::Japanese Yen::0.38::125.0::4200::+81::.jp::4
+S::Japan::Tokyo Metropolis::TM::Tokyo::Tokyo::0.02::14.0::Japanese
+S::Japan::Osaka Prefecture::OS::Osaka::Osaka::0.02::9.0::Japanese
+S::Japan::Hokkaido::HK::Sapporo::Sapporo::0.83::5.0::Japanese
+S::Japan::Aichi Prefecture::AI::Nagoya::Nagoya::0.05::7.5::Japanese
+C::Africa::30.3::1400::4
+N::Africa::Nigeria::NG::Abuja::Lagos::Naira::0.92::220.0::500::+234::.ng::4
+S::Nigeria::Lagos State::LA::Ikeja::Lagos::0.004::15.0::English
+S::Nigeria::Kano State::KN::Kano::Kano::0.048::16.0::Hausa
+S::Nigeria::Rivers State::RI::Port Harcourt::Port Harcourt::0.11::8.0::English
+S::Nigeria::Oyo State::OY::Ibadan::Ibadan::0.29::8.5::Yoruba
+N::Africa::South Africa::ZA::Pretoria::Johannesburg::Rand::1.2::61.0::400::+27::.za::4
+S::South Africa::Gauteng::GT::Johannesburg::Johannesburg::0.02::16.0::English
+S::South Africa::Western Cape::WC::Cape Town::Cape Town::0.13::7.0::English
+S::South Africa::KwaZulu Natal::ZN::Pietermaritzburg::Durban::0.09::11.0::Zulu
+S::South Africa::Eastern Cape::EC::Bhisho::Port Elizabeth::0.17::7.0::Xhosa
+N::Africa::Egypt::EG::Cairo::Cairo::Egyptian Pound::1.0::110.0::360::+20::.eg::4
+S::Egypt::Cairo Governorate::CA::Cairo::Cairo::0.003::10.0::Arabic
+S::Egypt::Giza Governorate::GZ::Giza::Giza::0.001::8.0::Arabic
+S::Egypt::Alexandria Governorate::AL::Alexandria::Alexandria::0.003::6.0::Arabic
+S::Egypt::Red Sea Governorate::RS::Hurghada::Hurghada::0.20::0.4::Arabic
+N::Africa::Kenya::KE::Nairobi::Nairobi::Kenyan Shilling::0.58::58.0::120::+254::.ke::3
+S::Kenya::Nairobi County::NA::Nairobi::Nairobi::0.0007::5.0::Swahili
+S::Kenya::Mombasa County::MO::Mombasa::Mombasa::0.002::1.4::Swahili
+S::Kenya::Kisumu County::KI::Kisumu::Kisumu::0.002::1.2::Swahili
+C::South America::17.8::430::3
+N::South America::Brazil::BR::Brasilia::Sao Paulo::Brazilian Real::8.5::215.0::2000::+55::.br::5
+S::Brazil::Sao Paulo::SP::Sao Paulo::Sao Paulo::0.25::46.0::Portuguese
+S::Brazil::Rio de Janeiro::RJ::Rio de Janeiro::Rio de Janeiro::0.04::17.0::Portuguese
+S::Brazil::Minas Gerais::MG::Belo Horizonte::Belo Horizonte::0.59::21.0::Portuguese
+S::Brazil::Bahia::BA::Salvador::Salvador::0.56::15.0::Portuguese
+S::Brazil::Parana::PR::Curitiba::Curitiba::0.20::11.0::Portuguese
+N::South America::Argentina::AR::Buenos Aires::Buenos Aires::Argentine Peso::2.8::46.0::600::+54::.ar::4
+S::Argentina::Buenos Aires Province::BA::La Plata::La Plata::0.3::17.0::Spanish
+S::Argentina::Cordoba Province::CB::Cordoba::Cordoba::0.17::4.0::Spanish
+S::Argentina::Santa Fe Province::SF::Santa Fe::Rosario::0.13::3.5::Spanish
+S::Argentina::Mendoza Province::ME::Mendoza::Mendoza::0.15::2.0::Spanish
+N::South America::Chile::CL::Santiago::Santiago::Chilean Peso::0.76::20.0::350::+56::.cl::3
+S::Chile::Santiago Metropolitan Region::RMS::Santiago::Santiago::0.02::8.0::Spanish
+S::Chile::Valparaiso Region::VAL::Valparaiso::Valparaiso::0.02::2.0::Spanish
+S::Chile::Biobio Region::BIO::Concepcion::Concepcion::0.04::2.0::Spanish
+C::Oceania::8.5::45::2
+N::Oceania::Australia::AU::Canberra::Sydney::Australian Dollar::7.7::26.0::1800::+61::.au::6
+S::Australia::New South Wales::NSW::Sydney::Sydney::0.81::8.0::English
+S::Australia::Victoria::VIC::Melbourne::Melbourne::0.24::7.0::English
+S::Australia::Queensland::QLD::Brisbane::Brisbane::1.73::5.5::English
+S::Australia::Western Australia::WA::Perth::Perth::2.53::3.0::English
+S::Australia::South Australia::SA::Adelaide::Adelaide::0.98::1.8::English
+S::Australia::Tasmania::TAS::Hobart::Hobart::0.09::0.6::English
+N::Oceania::New Zealand::NZ::Wellington::Auckland::New Zealand Dollar::0.27::5.0::250::+64::.nz::3
+S::New Zealand::Auckland Region::AKL::Auckland::Auckland::0.05::1.7::English
+S::New Zealand::Wellington Region::WGN::Wellington::Wellington::0.01::0.5::English
+S::New Zealand::Canterbury Region::CAN::Christchurch::Christchurch::0.45::0.7::English
+C::Antarctica::14.0::0::0

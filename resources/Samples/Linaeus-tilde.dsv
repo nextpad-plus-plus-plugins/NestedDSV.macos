@@ -1,0 +1,79 @@
+H~ND_LINNAEUS_SAMPLER~20251201A~1~5~35~7~5~5~20
+K~Life~Animalia~Animals
+P~Animalia~Arthropoda~Arthropods
+C~Arthropoda~Insecta~Insects
+C~Arthropoda~Arachnida~Spiders & scorpions
+C~Arthropoda~Crustacea~Crabs & shrimps
+C~Arthropoda~Diplopoda~Millipedes
+C~Arthropoda~Chilopoda~Centipedes
+C~Arthropoda~Branchiopoda~Fairy shrimp
+C~Arthropoda~Malacostraca~Malacostracans
+P~Animalia~Mollusca~Mollusks
+C~Mollusca~Gastropoda~Snails & slugs
+C~Mollusca~Bivalvia~Clams & oysters
+C~Mollusca~Cephalopoda~Squid & octopus
+C~Mollusca~Polyplacophora~Chitons
+C~Mollusca~Scaphopoda~Tusk shells
+C~Mollusca~Monoplacophora~Monoplacophorans
+C~Mollusca~Aplacophora~Worm mollusks
+P~Animalia~Annelida~Segmented worms
+C~Annelida~Clitellata~Earthworms & leeches
+C~Annelida~Polychaeta~Bristle worms
+C~Annelida~Hirudinea~Leeches
+C~Annelida~Oligochaeta~Earthworms
+C~Annelida~Echiura~Spoon worms
+C~Annelida~Sipuncula~Peanut worms
+C~Annelida~Pogonophora~Beard worms
+P~Animalia~Echinodermata~Echinoderms
+C~Echinodermata~Asteroidea~Starfishes
+C~Echinodermata~Ophiuroidea~Brittle stars
+C~Echinodermata~Echinoidea~Sea urchins
+C~Echinodermata~Holothuroidea~Sea cucumbers
+C~Echinodermata~Crinoidea~Sea lilies
+C~Echinodermata~Concentricycloidea~Sea daisies
+C~Echinodermata~Blastoidea~Blastoids (extinct)
+P~Animalia~Chordata~Chordates
+C~Chordata~Aves~Birds
+C~Chordata~Reptilia~Reptiles
+C~Chordata~Amphibia~Amphibians
+C~Chordata~Actinopterygii~Ray-finned fishes
+C~Chordata~Chondrichthyes~Cartilaginous fishes
+C~Chordata~Agnatha~Jawless fishes
+C~Chordata~Mammalia~Mammals
+O~Mammalia~Primates~Primates
+F~Primates~Hominidae~Great apes
+G~Hominidae~Homo~Humans
+S~Homo~Homo sapiens~Modern human
+S~Homo~Homo erectus~Erect human
+S~Homo~Homo habilis~Handy human
+S~Homo~Homo ergaster~African Homo
+G~Hominidae~Pan~Chimpanzees
+S~Pan~Pan troglodytes~Common chimpanzee
+S~Pan~Pan paniscus~Bonobo
+S~Pan~Pan silvestris~Forest chimpanzee
+S~Pan~Pan vetus~Early chimpanzee
+G~Hominidae~Gorilla~Gorillas
+S~Gorilla~Gorilla gorilla~Western gorilla
+S~Gorilla~Gorilla beringei~Eastern gorilla
+S~Gorilla~Gorilla graueri~Grauer’s gorilla
+S~Gorilla~Gorilla diehli~Cross River gorilla
+G~Hominidae~Pongo~Orangutans
+S~Pongo~Pongo pygmaeus~Bornean orangutan
+S~Pongo~Pongo abelii~Sumatran orangutan
+S~Pongo~Pongo tapanuliensis~Tapanuli orangutan
+S~Pongo~Pongo silvestris~Forest orangutan
+G~Hominidae~Hylobates~Gibbons
+S~Hylobates~Hylobates lar~Lar gibbon
+S~Hylobates~Hylobates agilis~Agile gibbon
+S~Hylobates~Hylobates muelleri~Mueller’s gibbon
+S~Hylobates~Hylobates pileatus~Pileated gibbon
+F~Primates~Cercopithecidae~Old World monkeys
+F~Primates~Callitrichidae~Marmosets & tamarins
+F~Primates~Atelidae~Howler & spider monkeys
+F~Primates~Lemuridae~True lemurs
+O~Mammalia~Carnivora~Carnivores
+O~Mammalia~Rodentia~Rodents
+O~Mammalia~Chiroptera~Bats
+O~Mammalia~Cetartiodactyla~Ungulates & whales
+O~Mammalia~Perissodactyla~Odd-toed ungulates
+O~Mammalia~Lagomorpha~Rabbits & hares

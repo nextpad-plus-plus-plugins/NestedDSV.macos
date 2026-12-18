@@ -1,0 +1,45 @@
+H^ND_APOLLO_MISSIONS_CREWED^20251201B^11^33
+M^Apollo 7^3^CM-101^(None)^N^N^10d 20h 09m^1968-10-11^Saturn IB^1968-10-22^USS Essex^(None)^0^0h 0m^0
+C^Apollo 7^Walter M. Schirra^Commander^Navy Pilot^1923-03-12^45^2007-05-02
+C^Apollo 7^Donn F. Eisele^Command Module Pilot^Air Force Test Pilot^1930-06-23^38^1987-12-01
+C^Apollo 7^R. Walter Cunningham^Lunar Module Pilot^Marine Corps Pilot^1932-03-16^36^2023-01-03
+M^Apollo 8^3^Charlie Brown^(None)^Y^N^6d 03h 00m^1968-12-21^Saturn V^1968-12-27^USS Yorktown^(None)^0^0h 0m^0
+C^Apollo 8^Frank Borman^Commander^Air Force Pilot^1928-03-14^40^2023-11-07
+C^Apollo 8^James A. Lovell^Command Module Pilot^Navy Pilot^1928-03-25^40^2025-08-07
+C^Apollo 8^William A. Anders^Lunar Module Pilot^Air Force Pilot^1933-10-17^35^2024-06-07
+M^Apollo 9^3^Gumdrop^Spider^N^N^10d 01h 00m^1969-03-03^Saturn V^1969-03-13^USS Guadalcanal^(None)^0^0h 0m^0
+C^Apollo 9^James A. McDivitt^Commander^Air Force Pilot^1929-06-10^39^2022-10-13
+C^Apollo 9^David R. Scott^Command Module Pilot^Air Force Pilot^1932-06-06^36^(Alive)
+C^Apollo 9^Russell L. Schweickart^Lunar Module Pilot^Air Force Pilot^1935-10-25^33^(Alive)
+M^Apollo 10^3^Charlie Brown^Snoopy^Y^N^8d 03h 23m^1969-05-18^Saturn V^1969-05-26^USS Princeton^(None)^0^0h 0m^0
+C^Apollo 10^Thomas P. Stafford^Commander^Air Force Pilot^1930-09-17^38^(Alive)
+C^Apollo 10^John W. Young^Command Module Pilot^Navy Pilot^1930-09-24^38^2018-01-05
+C^Apollo 10^Eugene A. Cernan^Lunar Module Pilot^Navy Pilot^1934-03-14^35^2017-01-16
+M^Apollo 11^3^Columbia^Eagle^Y^Y^8d 03h 18m^1969-07-16^Saturn V^1969-07-24^USS Hornet^Tranquility Base, Mare Tranquillitatis^2^2h 31m^21.6
+C^Apollo 11^Neil A. Armstrong^Commander^Test Pilot^1930-08-05^38^2012-08-25
+C^Apollo 11^Michael Collins^Command Module Pilot^Air Force Pilot^1930-10-31^38^2021-04-28
+C^Apollo 11^Edwin E. Aldrin Jr.^Lunar Module Pilot^Air Force Pilot^1930-01-20^39^(Alive)
+M^Apollo 12^3^Yankee Clipper^Intrepid^Y^Y^10d 04h 36m^1969-11-14^Saturn V^1969-11-24^USS Hornet^Ocean of Storms^2^7h 45m^34.4
+C^Apollo 12^Charles Conrad Jr.^Commander^Navy Pilot^1930-06-02^39^1999-07-08
+C^Apollo 12^Richard F. Gordon Jr.^Command Module Pilot^Navy Pilot^1929-10-05^40^2017-11-06
+C^Apollo 12^Alan L. Bean^Lunar Module Pilot^Navy Pilot^1932-03-15^37^2018-05-26
+M^Apollo 13^3^Odyssey^Aquarius^Y^N^5d 22h 54m^1970-04-11^Saturn V^1970-04-17^USS Iwo Jima^(None)^0^0h 0m^0
+C^Apollo 13^James A. Lovell^Commander^Navy Pilot^1928-03-25^42^2025-08-07
+C^Apollo 13^John L. Swigert^Command Module Pilot^Air Force Pilot^1931-08-30^38^1982-12-27
+C^Apollo 13^Fred W. Haise^Lunar Module Pilot^Marine Corps Pilot^1933-11-14^36^(Alive)
+M^Apollo 14^3^Kitty Hawk^Antares^Y^Y^9d 00h 54m^1971-01-31^Saturn V^1971-02-09^USS New Orleans^Fra Mauro^2^9h 21m^42.3
+C^Apollo 14^Alan B. Shepard Jr.^Commander^Navy Pilot^1923-11-18^47^1998-07-21
+C^Apollo 14^Stuart A. Roosa^Command Module Pilot^Air Force Pilot^1933-08-16^37^1994-12-12
+C^Apollo 14^Edgar D. Mitchell^Lunar Module Pilot^Navy Pilot^1930-09-17^40^2016-02-04
+M^Apollo 15^3^Endeavour^Falcon^Y^Y^12d 07h 12m^1971-07-26^Saturn V^1971-08-07^USS Okinawa^Hadley–Apennine^3^18h 30m^77
+C^Apollo 15^David R. Scott^Commander^Air Force Pilot^1932-06-06^39^(Alive)
+C^Apollo 15^Alfred M. Worden^Command Module Pilot^Air Force Pilot^1932-02-07^39^2020-03-18
+C^Apollo 15^James B. Irwin^Lunar Module Pilot^Air Force Pilot^1930-03-17^41^1991-08-08
+M^Apollo 16^3^Casper^Orion^Y^Y^11d 01h 51m^1972-04-16^Saturn V^1972-04-27^USS Ticonderoga^Descartes Highlands^3^20h 14m^95.7
+C^Apollo 16^John W. Young^Commander^Navy Pilot^1930-09-24^41^2018-01-05
+C^Apollo 16^Thomas K. Mattingly II^Command Module Pilot^Navy Pilot^1936-03-17^36^(Alive)
+C^Apollo 16^Charles M. Duke Jr.^Lunar Module Pilot^Air Force Pilot^1935-10-03^36^(Alive)
+M^Apollo 17^3^America^Challenger^Y^Y^12d 13h 52m^1972-12-07^Saturn V^1972-12-19^USS Ticonderoga^Taurus–Littrow Valley^3^22h 04m^110.5
+C^Apollo 17^Eugene A. Cernan^Commander^Navy Pilot^1934-03-14^38^2017-01-16
+C^Apollo 17^Ronald E. Evans^Command Module Pilot^Navy Pilot^1933-11-10^39^1990-04-07
+C^Apollo 17^Harrison H. Schmitt^Lunar Module Pilot^Geologist^1935-07-03^37^(Alive)
