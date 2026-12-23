@@ -223,6 +223,15 @@ ND_EXPORT void beNotified(SCNotification* notifyCode) {
          dsvPanel().checkThemeStyles();
          break;
 
+      case NPPN_WORDSTYLESUPDATED:
+         // Host 1.1.5+ emits this right after a theme / Style Configurator
+         // change wipes the style slots - reload field styles immediately
+         // instead of waiting for the next paint. The SCN_PAINTED sentinel
+         // check above stays as the old-host (<= 1.1.4) path; the handler
+         // is guarded and idempotent, so both paths may fire.
+         dsvPanel().checkThemeStyles();
+         break;
+
       case NPPN_FILECLOSED:
          dsvPanel().delDocInfo(static_cast<intptr_t>(notifyCode->nmhdr.idFrom));
          break;
